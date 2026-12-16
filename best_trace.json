@@ -1,0 +1,288 @@
+{
+  "model": "SmolLM2-135M-Instruct (mock \u2014 real logprobs blocked, see docstring)",
+  "task": "sum 1..1000 by 10 blocks of 100",
+  "temperature": 0.7,
+  "seed": 42,
+  "source": "mock",
+  "real_verified": false,
+  "rarity_nats": 27.247,
+  "quantum_nats": 13.624,
+  "passes_quantum_6nats": true,
+  "n_trials": 1,
+  "verify": {
+    "chain_intact": true,
+    "answer_verified": true,
+    "sig_valid": true
+  },
+  "public_key": "934f5b06c978b329537f86eb43c3452eafbed8a3e58f36acd32c3a47e0300c4a3eef16936fa6150dd3144a4c1d21a27c42418979dcd9342679aec34b166b5366",
+  "narrative_root": "ca3f3ca0b6f7005d8f26ff457e2757706a8d0e64c85041afe9824b90a42e6d3829c5cac93812bc794360f938fd776c29d23adacbcc5238951b6ed28fcb15d751",
+  "trace_root": "ac0196e9fe80fd53158491fa8bdb457b2899fd8d7d56f4da3b23d7cb7cff81154aff96269ef5c77d25ce021f587b00fc96d138a13c4690778fa010ea8c24b0ca",
+  "signature": "c64a6911785112124cc0bdd60bca50688761a39bf8639113c9ff624a8848f2e42b7a882128162439469dcc7f5cc010812df17d46739e6bf215346010775d188f",
+  "genesis": "732cd7ad82d5306dd273537f793ff3a0d3979583768b6119eeec524f8228ebd2164e0e146b97ccf1f35ff7ab67fa732b7946fff81b02c957acf4ef98c4587636",
+  "nonce": "17d4b7718cb410d9e78fc897da1224e044618357796de846d66592fc0a83620a",
+  "steps": [
+    {
+      "token": "split-10-blocks",
+      "topk": [
+        [
+          "split-10-blocks",
+          0.178394
+        ],
+        [
+          "split-5-blocks",
+          0.543759
+        ],
+        [
+          "direct-sum",
+          0.277847
+        ]
+      ],
+      "hash": "21798d5ae55f7fd25f96a263cdab1a94edcf8c778cf60d1a5d198e11bef822d61cc9e1de2908d8b1ebd34b4cd11c5cf61606b0a47070e02b533135630150b9d7"
+    },
+    {
+      "token": "block1=5050",
+      "topk": [
+        [
+          "block1=5050",
+          0.131948
+        ],
+        [
+          "block1=5000",
+          0.56788
+        ],
+        [
+          "block1=5100",
+          0.300172
+        ]
+      ],
+      "hash": "1c6cff092946c1983d81e5844dfb3750d65c9a379b08a85dce07ff7d01211d4adb7d5336eeeee6c4aaabe1efeeaf12e48d0cf965e932136479dad292ceb5a0b9"
+    },
+    {
+      "token": "block2=15050",
+      "topk": [
+        [
+          "block2=15050",
+          0.099102
+        ],
+        [
+          "block2=15000",
+          0.634137
+        ],
+        [
+          "block2=15100",
+          0.266762
+        ]
+      ],
+      "hash": "48fdc686170c2acc6ffbdd6b5a03c4c0dd03ae71b7dd50c504442ab4dcfcc2e50af1fe8b1ae8a72c733b3667a75f0338828d8c98cbe6865be01d39a381cfaafa"
+    },
+    {
+      "token": "block3=25050",
+      "topk": [
+        [
+          "block3=25050",
+          0.11016
+        ],
+        [
+          "block3=25000",
+          0.593313
+        ],
+        [
+          "block3=25100",
+          0.296527
+        ]
+      ],
+      "hash": "8abb0dd73c4ed8ffa8ce32c084f31db6ff1a99280e48a4423ceb5a8040df8117edbecd9a9f7a2af268ecda5935b253020cf0e2cf49646badd1650abf219d4e51"
+    },
+    {
+      "token": "block4=35050",
+      "topk": [
+        [
+          "block4=35050",
+          0.088417
+        ],
+        [
+          "block4=35000",
+          0.673583
+        ],
+        [
+          "block4=35100",
+          0.238
+        ]
+      ],
+      "hash": "e3d33b1d7e8b970f3d715e157dfa62e9646694324275eed81e235888304e54965a7162d8282c3f942f6fe0842043cc115e5498e8cc05ba71251a37b0183b0820"
+    },
+    {
+      "token": "block5=45050",
+      "topk": [
+        [
+          "block5=45050",
+          0.121522
+        ],
+        [
+          "block5=45000",
+          0.551364
+        ],
+        [
+          "block5=45100",
+          0.327114
+        ]
+      ],
+      "hash": "0e8789412fb9ca5744be5f320d8fd76533d8d42439a02283953277f7a5dce4278c1d665d1204466fe0d6b3283c44b3afa33633bc743581bdd0d5de5c942d2702"
+    },
+    {
+      "token": "block6=55050",
+      "topk": [
+        [
+          "block6=55050",
+          0.099461
+        ],
+        [
+          "block6=55000",
+          0.61997
+        ],
+        [
+          "block6=55100",
+          0.280569
+        ]
+      ],
+      "hash": "3d23d8d2c03ab2b6ad925b546b96e447fbd3c73f71fd67ed8ecd7aa9e8ff8f513cdc453f8e5932aa6a7bd3e22bb26c00cea8f7023f57ef5db9773d904b7f45cd"
+    },
+    {
+      "token": "block7=65050",
+      "topk": [
+        [
+          "block7=65050",
+          0.078553
+        ],
+        [
+          "block7=65000",
+          0.698284
+        ],
+        [
+          "block7=65100",
+          0.223163
+        ]
+      ],
+      "hash": "b889605ba707009f6710232ed83ec4210ddb9b02ece53eadf708260f9c9b2657a5deb605249f5afda9c4711b646abca4e40482c8bdd72b1c0948ce409eb3112c"
+    },
+    {
+      "token": "block8=75050",
+      "topk": [
+        [
+          "block8=75050",
+          0.110481
+        ],
+        [
+          "block8=75000",
+          0.578763
+        ],
+        [
+          "block8=75100",
+          0.310757
+        ]
+      ],
+      "hash": "ad10f47ba5f03d9bf7bb10775f43f542e27ee0b10db5145b1272fdfa36b37edcc0b80398947bea446986a46b3a53f846248820e5b1c92c99190f00cb772f5be4"
+    },
+    {
+      "token": "block9=85050",
+      "topk": [
+        [
+          "block9=85050",
+          0.088798
+        ],
+        [
+          "block9=85000",
+          0.659888
+        ],
+        [
+          "block9=85100",
+          0.251314
+        ]
+      ],
+      "hash": "f1f47e3e85cb78ca7f9227c24b374705b1390dec962482bdbecb57b3dbc45a5f4a4e65807cc4ea9992ca14ff4db0e922cea1f6a1a18282faa058aaf9d3f27258"
+    },
+    {
+      "token": "block10=95050",
+      "topk": [
+        [
+          "block10=95050",
+          0.099792
+        ],
+        [
+          "block10=95000",
+          0.605644
+        ],
+        [
+          "block10=95100",
+          0.294564
+        ]
+      ],
+      "hash": "b0a1d98682aa9392611a9f026d22c989bfdddbcb10e6715edc1d297d621ab380c7fbb9f393644ef312de62d51ed81e937f01bc4030378152aa4f897b608246b3"
+    },
+    {
+      "token": "total=500500",
+      "topk": [
+        [
+          "total=500500",
+          0.069496
+        ],
+        [
+          "total=500000",
+          0.709156
+        ],
+        [
+          "total=501000",
+          0.221348
+        ]
+      ],
+      "hash": "59b13e03d24fca8264f6b11b38e2591f5992febc4007c178e22afb166c65030856ee32fda0fdd17f59742985e77d929ad06771f1465fec24231426f763551205"
+    }
+  ],
+  "sweep": [
+    {
+      "temp": 0.7,
+      "seed": 42,
+      "rarity": 27.247
+    },
+    {
+      "temp": 0.7,
+      "seed": 123,
+      "rarity": 27.247
+    },
+    {
+      "temp": 0.7,
+      "seed": 7,
+      "rarity": 27.247
+    },
+    {
+      "temp": 1.0,
+      "seed": 42,
+      "rarity": 22.45
+    },
+    {
+      "temp": 1.0,
+      "seed": 123,
+      "rarity": 22.45
+    },
+    {
+      "temp": 1.0,
+      "seed": 7,
+      "rarity": 22.45
+    },
+    {
+      "temp": 1.2,
+      "seed": 42,
+      "rarity": 20.705
+    },
+    {
+      "temp": 1.2,
+      "seed": 123,
+      "rarity": 20.705
+    },
+    {
+      "temp": 1.2,
+      "seed": 7,
+      "rarity": 20.705
+    }
+  ]
+}
